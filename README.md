@@ -83,7 +83,7 @@ zepto-ecommerce-sql-analysis/
 ```
 
 ## 👩‍💻 Author
-**Nallaganapriya**
+**Nalla Ganapriya**
 
 Aspiring Data Analyst | SQL | PostgreSQL | Excel
 
